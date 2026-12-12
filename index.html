@@ -287,6 +287,7 @@
           <a href="#home" data-nav="home">Work</a>
           <a href="#long-form" data-nav="long-form">Long-Form</a>
           <a href="#trailers" data-nav="trailers">Trailers</a>
+		  <a href="#extra" data-nav="extra">Extra Work</a>
           <a href="#about">About</a>
           <a href="#contact">Contact</a>
         </div>
@@ -1062,6 +1063,50 @@ I am rather curious what the editing would look like if I only had to be the edi
 
     <!-- ========================= ABOUT ======================== -->
     <section id="about" data-view="home">
+		<section id="extra" data-view="extra">
+  <div class="container">
+    <a class="back-link" href="#home">&larr; Back to home</a>
+    <div class="section-heading">
+      <h2>Extra<br>Work</h2>
+      <p>Side quests outside my usual editing.</p>
+    </div>
+
+    <!-- STAR WARS THEORY -->
+    <h3>Star Wars Theory (3.38M subscribers), 2020</h3>
+    <p>Custom mods and 3D modelling for his livestreams.</p>
+    <div class="video-list">
+      <article class="video-card">
+        <div class="video-embed">
+          <iframe src="https://www.youtube.com/embed/_OQ96L38Ovk" title="A Kind Word From Star Wars Theory" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-info">
+          <h3>A Kind Word From Star Wars Theory</h3>
+        </div>
+      </article>
+      <article class="video-card">
+        <div class="video-embed">
+          <iframe src="https://www.youtube.com/embed/ke-uVx7GCuw?start=10" title="Pre Vizsla mod livestream" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-info">
+          <h3>Pre Vizsla Mod Special Livestream</h3>
+          <p class="role">3D Modelling · Modding</p>
+        </div>
+      </article>
+      <article class="video-card">
+        <div class="video-embed">
+          <iframe src="https://www.youtube.com/embed/tqsH2mXG12o?start=52" title="The Son mod livestream" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-info">
+          <h3>The Son Mod Special Livestream</h3>
+          <p class="role">3D Modelling · Modding</p>
+        </div>
+      </article>
+    </div>
+
+    <!-- ADD MORE EXTRA WORK BELOW THIS LINE -->
+
+  </div>
+</section>
       <div class="container">
         <div class="about-grid">
 
@@ -1189,7 +1234,7 @@ I am rather curious what the editing would look like if I only had to be the edi
 
       function route() {
         var hash = decodeURIComponent(location.hash.replace('#', '')) || 'home';
-        var view = (hash === 'long-form' || hash === 'trailers') ? hash : 'home';
+        var view = (hash === 'long-form' || hash === 'trailers' || hash === 'extra') view = 'extra';) ? hash : 'home';
 
         sections.forEach(function (sec) {
           sec.hidden = sec.getAttribute('data-view') !== view;
