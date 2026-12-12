@@ -1234,7 +1234,8 @@ I am rather curious what the editing would look like if I only had to be the edi
 
       function route() {
         var hash = decodeURIComponent(location.hash.replace('#', '')) || 'home';
-        var view = (hash === 'long-form' || hash === 'trailers' || hash === 'extra') view = 'extra';) ? hash : 'home';
+        var view = (hash === 'long-form' || hash === 'trailers') ? hash : 'home';
+		  if (hash === 'extra') view = 'extra';
 
         sections.forEach(function (sec) {
           sec.hidden = sec.getAttribute('data-view') !== view;
